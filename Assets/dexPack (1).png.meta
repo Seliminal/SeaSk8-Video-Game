@@ -1,0 +1,2875 @@
+fileFormatVersion: 2
+guid: 5731c9c41ad3bee418bc9b086cf4cd38
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 7263129433702527264
+    second: dexPack (1)_0
+  - first:
+      213: -7828537476056399753
+    second: dexPack (1)_1
+  - first:
+      213: 7765831023526333733
+    second: dexPack (1)_2
+  - first:
+      213: -7129096600960073926
+    second: dexPack (1)_3
+  - first:
+      213: -573314326002631757
+    second: dexPack (1)_4
+  - first:
+      213: -9118708900086728211
+    second: dexPack (1)_5
+  - first:
+      213: 549720278220466801
+    second: dexPack (1)_6
+  - first:
+      213: 4276458214151197455
+    second: dexPack (1)_7
+  - first:
+      213: 1065459798223079242
+    second: dexPack (1)_8
+  - first:
+      213: 1112948718244317694
+    second: dexPack (1)_9
+  - first:
+      213: 3544128142827766072
+    second: dexPack (1)_10
+  - first:
+      213: -4879688037274425190
+    second: dexPack (1)_11
+  - first:
+      213: -8289861095134091121
+    second: dexPack (1)_12
+  - first:
+      213: 3216406907773634197
+    second: dexPack (1)_13
+  - first:
+      213: 1857638283740255438
+    second: dexPack (1)_14
+  - first:
+      213: 1922988452640098691
+    second: dexPack (1)_15
+  - first:
+      213: 6231729158687718654
+    second: dexPack (1)_16
+  - first:
+      213: 684513498366543043
+    second: dexPack (1)_17
+  - first:
+      213: 6321354758685127958
+    second: dexPack (1)_18
+  - first:
+      213: 3918810705547404252
+    second: dexPack (1)_19
+  - first:
+      213: 7849986783550352450
+    second: dexPack (1)_20
+  - first:
+      213: 6799276767308925523
+    second: dexPack (1)_21
+  - first:
+      213: 4227473472728521428
+    second: dexPack (1)_22
+  - first:
+      213: -4076831496285682358
+    second: dexPack (1)_23
+  - first:
+      213: 3439224702126694115
+    second: dexPack (1)_24
+  - first:
+      213: -1468864445630969487
+    second: dexPack (1)_25
+  - first:
+      213: -8626225702992262220
+    second: dexPack (1)_26
+  - first:
+      213: -4260317085275252379
+    second: dexPack (1)_27
+  - first:
+      213: -8278330062050058477
+    second: dexPack (1)_28
+  - first:
+      213: 8880664399557166919
+    second: dexPack (1)_29
+  - first:
+      213: -794334696636265290
+    second: dexPack (1)_30
+  - first:
+      213: -5823445524820984822
+    second: dexPack (1)_31
+  - first:
+      213: -4152644069806365547
+    second: dexPack (1)_32
+  - first:
+      213: 3122372885916263504
+    second: dexPack (1)_33
+  - first:
+      213: 3286460062035753144
+    second: dexPack (1)_34
+  - first:
+      213: 9200680545841234336
+    second: dexPack (1)_35
+  - first:
+      213: 5847522640181543305
+    second: dexPack (1)_36
+  - first:
+      213: -6179517345200623088
+    second: dexPack (1)_37
+  - first:
+      213: -18869317041605057
+    second: dexPack (1)_38
+  - first:
+      213: 8822482618887224104
+    second: dexPack (1)_39
+  - first:
+      213: -2001395013117114416
+    second: dexPack (1)_40
+  - first:
+      213: -1362043973251001044
+    second: dexPack (1)_41
+  - first:
+      213: 8318199823138358253
+    second: dexPack (1)_42
+  - first:
+      213: 4533110785278633142
+    second: dexPack (1)_43
+  - first:
+      213: 7177340549005917962
+    second: dexPack (1)_44
+  - first:
+      213: -6478753493924458200
+    second: dexPack (1)_45
+  - first:
+      213: 1329222591666878502
+    second: dexPack (1)_46
+  - first:
+      213: -4941391681037133750
+    second: dexPack (1)_47
+  - first:
+      213: -2285082872024602841
+    second: dexPack (1)_48
+  - first:
+      213: 3604536144159304610
+    second: dexPack (1)_49
+  - first:
+      213: -9136707551217801881
+    second: dexPack (1)_50
+  - first:
+      213: 2318697797027887721
+    second: dexPack (1)_51
+  - first:
+      213: 3656848050158809093
+    second: dexPack (1)_52
+  - first:
+      213: 6049053484687986327
+    second: dexPack (1)_53
+  - first:
+      213: 2833374748635591064
+    second: dexPack (1)_54
+  - first:
+      213: -5749103861596575
+    second: dexPack (1)_55
+  - first:
+      213: 4930835126086032285
+    second: dexPack (1)_56
+  - first:
+      213: 6508946745472289746
+    second: dexPack (1)_57
+  - first:
+      213: 8728893629985815117
+    second: dexPack (1)_58
+  - first:
+      213: -5451306989940219033
+    second: dexPack (1)_59
+  - first:
+      213: -2855124866442445642
+    second: dexPack (1)_60
+  - first:
+      213: -5914411715563218004
+    second: dexPack (1)_61
+  - first:
+      213: -5120775508560471927
+    second: dexPack (1)_62
+  - first:
+      213: 52004426268976300
+    second: dexPack (1)_63
+  - first:
+      213: 2605691361361560662
+    second: dexPack (1)_64
+  - first:
+      213: 99144880360695238
+    second: dexPack (1)_65
+  - first:
+      213: -3716156297434626105
+    second: dexPack (1)_66
+  - first:
+      213: 796275095198356151
+    second: dexPack (1)_67
+  - first:
+      213: 3664916129589945106
+    second: dexPack (1)_68
+  - first:
+      213: 3162623377225427347
+    second: dexPack (1)_69
+  - first:
+      213: -3035641877532095243
+    second: dexPack (1)_70
+  - first:
+      213: 3146005227799812556
+    second: dexPack (1)_71
+  - first:
+      213: 699366665050459816
+    second: dexPack (1)_72
+  - first:
+      213: 1243112904263478017
+    second: dexPack (1)_73
+  - first:
+      213: -5334605184584247682
+    second: dexPack (1)_74
+  - first:
+      213: -7178521393981502120
+    second: dexPack (1)_75
+  - first:
+      213: -8789619491129786324
+    second: dexPack (1)_76
+  - first:
+      213: 5983937475251785815
+    second: dexPack (1)_77
+  - first:
+      213: -8018048963369345559
+    second: dexPack (1)_78
+  - first:
+      213: 4604338085530590152
+    second: dexPack (1)_79
+  - first:
+      213: 2431911914655959933
+    second: dexPack (1)_80
+  - first:
+      213: -7685761720866306682
+    second: dexPack (1)_81
+  - first:
+      213: -4185677682929047587
+    second: dexPack (1)_82
+  - first:
+      213: 1290526846523252869
+    second: dexPack (1)_83
+  - first:
+      213: 6555818520794969400
+    second: dexPack (1)_84
+  - first:
+      213: -7310780112399643749
+    second: dexPack (1)_85
+  - first:
+      213: -8242801856766282100
+    second: dexPack (1)_86
+  - first:
+      213: 7382613717195074770
+    second: dexPack (1)_87
+  - first:
+      213: -4269851391766599945
+    second: dexPack (1)_88
+  - first:
+      213: -3707303404118426265
+    second: dexPack (1)_89
+  - first:
+      213: 4999429936788571123
+    second: dexPack (1)_90
+  - first:
+      213: -1990098620729088701
+    second: dexPack (1)_91
+  - first:
+      213: 7177015279944981117
+    second: dexPack (1)_92
+  - first:
+      213: -7102085679625747735
+    second: dexPack (1)_93
+  - first:
+      213: 215836817728912570
+    second: dexPack (1)_94
+  - first:
+      213: 8554475130659929662
+    second: dexPack (1)_95
+  - first:
+      213: -7924058575976655230
+    second: dexPack (1)_96
+  - first:
+      213: -4258788693734262442
+    second: dexPack (1)_97
+  - first:
+      213: -1874914468467934850
+    second: dexPack (1)_98
+  - first:
+      213: 2374139801435588238
+    second: dexPack (1)_99
+  - first:
+      213: 6512831889061655575
+    second: dexPack (1)_100
+  - first:
+      213: -3590719568371235148
+    second: dexPack (1)_101
+  - first:
+      213: 3812786794394626458
+    second: dexPack (1)_102
+  - first:
+      213: 8555666578453262295
+    second: dexPack (1)_103
+  - first:
+      213: -9200950448754661812
+    second: dexPack (1)_104
+  - first:
+      213: -2015415952623004578
+    second: dexPack (1)_105
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: dexPack (1)_0
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 453
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 021f58dfcb1dbc460800000000000000
+      internalID: 7263129433702527264
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dexPack (1)_1
+      rect:
+        serializedVersion: 2
+        x: 26
+        y: 453
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77043d494a27b5390800000000000000
+      internalID: -7828537476056399753
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dexPack (1)_2
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 453
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52dcef6bb26c5cb60800000000000000
+      internalID: 7765831023526333733
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dexPack (1)_3
+      rect:
+        serializedVersion: 2
+        x: 39
+        y: 453
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3f745ab96c501d90800000000000000
+      internalID: -7129096600960073926
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dexPack (1)_4
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 96
+        width: 16
+        height: 352
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3bb78f578ad2b08f0800000000000000
+      internalID: -573314326002631757
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dexPack (1)_5
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 448
+        width: 30
+        height: 4
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de933208196d37180800000000000000
+      internalID: -9118708900086728211
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dexPack (1)_6
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 434
+        width: 30
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17ae8253eaff0a700800000000000000
+      internalID: 549720278220466801
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dexPack (1)_7
+      rect:
+        serializedVersion: 2
+        x: 49
+        y: 437
+        width: 30
+        height: 4
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f03984f8618095b30800000000000000
+      internalID: 4276458214151197455
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dexPack (1)_8
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 437
+        width: 30
+        height: 4
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a47cb8b9a0649ce00800000000000000
+      internalID: 1065459798223079242
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dexPack (1)_9
+      rect:
+        serializedVersion: 2
+        x: 181
+        y: 359
+        width: 86
+        height: 78
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef9cd2c66fcf17f00800000000000000
+      internalID: 1112948718244317694
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dexPack (1)_10
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 419
+        width: 30
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 831c6bfa4c54f2130800000000000000
+      internalID: 3544128142827766072
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dexPack (1)_11
+      rect:
+        serializedVersion: 2
+        x: 49
+        y: 421
+        width: 30
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a98e883759dd74cb0800000000000000
+      internalID: -4879688037274425190
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dexPack (1)_12
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 421
+        width: 30
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f88a33b614f74fc80800000000000000
+      internalID: -8289861095134091121
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dexPack (1)_13
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 403
+        width: 30
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 596c5f69a09f2ac20800000000000000
+      internalID: 3216406907773634197
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dexPack (1)_14
+      rect:
+        serializedVersion: 2
+        x: 49
+        y: 403
+        width: 30
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec411874d28a7c910800000000000000
+      internalID: 1857638283740255438
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dexPack (1)_15
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 403
+        width: 30
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3898aca2fc3dfaa10800000000000000
+      internalID: 1922988452640098691
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dexPack (1)_16
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 389
+        width: 30
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: efc760817ac8b7650800000000000000
+      internalID: 6231729158687718654
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dexPack (1)_17
+      rect:
+        serializedVersion: 2
+        x: 49
+        y: 389
+        width: 30
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c4091a6661ef7900800000000000000
+      internalID: 684513498366543043
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dexPack (1)_18
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 389
+        width: 30
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 615f6aa39a6f9b750800000000000000
+      internalID: 6321354758685127958
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dexPack (1)_19
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 375
+        width: 30
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd3a62ee299626630800000000000000
+      internalID: 3918810705547404252
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dexPack (1)_20
+      rect:
+        serializedVersion: 2
+        x: 49
+        y: 375
+        width: 30
+        height: 4
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24ca70d7361c0fc60800000000000000
+      internalID: 7849986783550352450
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dexPack (1)_21
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 375
+        width: 30
+        height: 4
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35ac30d1232eb5e50800000000000000
+      internalID: 6799276767308925523
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dexPack (1)_22
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 357
+        width: 30
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4dade5fa9b00baa30800000000000000
+      internalID: 4227473472728521428
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dexPack (1)_23
+      rect:
+        serializedVersion: 2
+        x: 49
+        y: 357
+        width: 30
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4584c6aa5f2c67c0800000000000000
+      internalID: -4076831496285682358
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dexPack (1)_24
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 357
+        width: 30
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ee920115a49abf20800000000000000
+      internalID: 3439224702126694115
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dexPack (1)_25
+      rect:
+        serializedVersion: 2
+        x: 181
+        y: 359
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17907fea19b8d9be0800000000000000
+      internalID: -1468864445630969487
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dexPack (1)_26
+      rect:
+        serializedVersion: 2
+        x: 197
+        y: 359
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4bb4dc44d6d794880800000000000000
+      internalID: -8626225702992262220
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dexPack (1)_27
+      rect:
+        serializedVersion: 2
+        x: 213
+        y: 359
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56914adde2050e4c0800000000000000
+      internalID: -4260317085275252379
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dexPack (1)_28
+      rect:
+        serializedVersion: 2
+        x: 229
+        y: 359
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31f91164ba67d1d80800000000000000
+      internalID: -8278330062050058477
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dexPack (1)_29
+      rect:
+        serializedVersion: 2
+        x: 245
+        y: 359
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 747001938357e3b70800000000000000
+      internalID: 8880664399557166919
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dexPack (1)_30
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 339
+        width: 30
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6bc4a3e4dc4f9f4f0800000000000000
+      internalID: -794334696636265290
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dexPack (1)_31
+      rect:
+        serializedVersion: 2
+        x: 49
+        y: 339
+        width: 30
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0cf43c2627fe2fa0800000000000000
+      internalID: -5823445524820984822
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dexPack (1)_32
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 339
+        width: 30
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5942f8c5838de56c0800000000000000
+      internalID: -4152644069806365547
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dexPack (1)_33
+      rect:
+        serializedVersion: 2
+        x: 181
+        y: 340
+        width: 5
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 054a951c895e45b20800000000000000
+      internalID: 3122372885916263504
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dexPack (1)_34
+      rect:
+        serializedVersion: 2
+        x: 198
+        y: 340
+        width: 5
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b83626930adb9d20800000000000000
+      internalID: 3286460062035753144
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dexPack (1)_35
+      rect:
+        serializedVersion: 2
+        x: 213
+        y: 340
+        width: 5
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a1c6ba85326faf70800000000000000
+      internalID: 9200680545841234336
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dexPack (1)_36
+      rect:
+        serializedVersion: 2
+        x: 230
+        y: 340
+        width: 5
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98143181cd2962150800000000000000
+      internalID: 5847522640181543305
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dexPack (1)_37
+      rect:
+        serializedVersion: 2
+        x: 245
+        y: 340
+        width: 5
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 012b3fb07b1fd3aa0800000000000000
+      internalID: -6179517345200623088
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dexPack (1)_38
+      rect:
+        serializedVersion: 2
+        x: 262
+        y: 340
+        width: 5
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f36b494c476fcbff0800000000000000
+      internalID: -18869317041605057
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dexPack (1)_39
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 323
+        width: 30
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82bb4d7c231cf6a70800000000000000
+      internalID: 8822482618887224104
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dexPack (1)_40
+      rect:
+        serializedVersion: 2
+        x: 49
+        y: 325
+        width: 30
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d78ae3e6dd9934e0800000000000000
+      internalID: -2001395013117114416
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dexPack (1)_41
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 325
+        width: 30
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2599e5093c091de0800000000000000
+      internalID: -1362043973251001044
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dexPack (1)_42
+      rect:
+        serializedVersion: 2
+        x: 181
+        y: 323
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de301ecdaae207370800000000000000
+      internalID: 8318199823138358253
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dexPack (1)_43
+      rect:
+        serializedVersion: 2
+        x: 181
+        y: 278
+        width: 86
+        height: 51
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b46604ed38d8ee30800000000000000
+      internalID: 4533110785278633142
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dexPack (1)_44
+      rect:
+        serializedVersion: 2
+        x: 197
+        y: 323
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0f318fb3390b9360800000000000000
+      internalID: 7177340549005917962
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dexPack (1)_45
+      rect:
+        serializedVersion: 2
+        x: 213
+        y: 323
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 821df4fe508d616a0800000000000000
+      internalID: -6478753493924458200
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dexPack (1)_46
+      rect:
+        serializedVersion: 2
+        x: 229
+        y: 323
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6287ab397e8527210800000000000000
+      internalID: 1329222591666878502
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dexPack (1)_47
+      rect:
+        serializedVersion: 2
+        x: 245
+        y: 323
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4816bb5276ac6bb0800000000000000
+      internalID: -4941391681037133750
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dexPack (1)_48
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 306
+        width: 30
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 727e4aa1c31c940e0800000000000000
+      internalID: -2285082872024602841
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dexPack (1)_49
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 290
+        width: 30
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2abeba48682e50230800000000000000
+      internalID: 3604536144159304610
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dexPack (1)_50
+      rect:
+        serializedVersion: 2
+        x: 49
+        y: 293
+        width: 30
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 765a809f3e4e33180800000000000000
+      internalID: -9136707551217801881
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dexPack (1)_51
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 293
+        width: 30
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96af3558c5bad2020800000000000000
+      internalID: 2318697797027887721
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dexPack (1)_52
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 274
+        width: 29
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 500bb434debbfb230800000000000000
+      internalID: 3656848050158809093
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dexPack (1)_53
+      rect:
+        serializedVersion: 2
+        x: 49
+        y: 277
+        width: 29
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 79e8a26581e82f350800000000000000
+      internalID: 6049053484687986327
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dexPack (1)_54
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 277
+        width: 29
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8917cff625b225720800000000000000
+      internalID: 2833374748635591064
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dexPack (1)_55
+      rect:
+        serializedVersion: 2
+        x: 181
+        y: 274
+        width: 6
+        height: 4
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16e7d8278339beff0800000000000000
+      internalID: -5749103861596575
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dexPack (1)_56
+      rect:
+        serializedVersion: 2
+        x: 213
+        y: 274
+        width: 6
+        height: 4
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9b50682c68dd6440800000000000000
+      internalID: 4930835126086032285
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dexPack (1)_57
+      rect:
+        serializedVersion: 2
+        x: 245
+        y: 274
+        width: 6
+        height: 4
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2db8fc1449c645a50800000000000000
+      internalID: 6508946745472289746
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dexPack (1)_58
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 258
+        width: 29
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4a79714282432970800000000000000
+      internalID: 8728893629985815117
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dexPack (1)_59
+      rect:
+        serializedVersion: 2
+        x: 49
+        y: 261
+        width: 29
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7636207cc211954b0800000000000000
+      internalID: -5451306989940219033
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dexPack (1)_60
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 261
+        width: 29
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6bc3052af0f8068d0800000000000000
+      internalID: -2855124866442445642
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dexPack (1)_61
+      rect:
+        serializedVersion: 2
+        x: 181
+        y: 258
+        width: 22
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cab127e61e9cbeda0800000000000000
+      internalID: -5914411715563218004
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dexPack (1)_62
+      rect:
+        serializedVersion: 2
+        x: 181
+        y: 215
+        width: 86
+        height: 51
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9889bb55ec95fe8b0800000000000000
+      internalID: -5120775508560471927
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dexPack (1)_63
+      rect:
+        serializedVersion: 2
+        x: 213
+        y: 258
+        width: 22
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca4a28a00c1c8b000800000000000000
+      internalID: 52004426268976300
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dexPack (1)_64
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 242
+        width: 30
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6548244dc76492420800000000000000
+      internalID: 2605691361361560662
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dexPack (1)_65
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 226
+        width: 30
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c5a23f4ebb306100800000000000000
+      internalID: 99144880360695238
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dexPack (1)_66
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 210
+        width: 29
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c70499598f8d6cc0800000000000000
+      internalID: -3716156297434626105
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dexPack (1)_67
+      rect:
+        serializedVersion: 2
+        x: 181
+        y: 210
+        width: 6
+        height: 4
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b2d9c0faffec0b00800000000000000
+      internalID: 796275095198356151
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dexPack (1)_68
+      rect:
+        serializedVersion: 2
+        x: 213
+        y: 210
+        width: 6
+        height: 4
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 213eec36dc56cd230800000000000000
+      internalID: 3664916129589945106
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dexPack (1)_69
+      rect:
+        serializedVersion: 2
+        x: 245
+        y: 210
+        width: 6
+        height: 4
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3992edd8435e3eb20800000000000000
+      internalID: 3162623377225427347
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dexPack (1)_70
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 194
+        width: 29
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5fc4660cbcb3fd5d0800000000000000
+      internalID: -3035641877532095243
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dexPack (1)_71
+      rect:
+        serializedVersion: 2
+        x: 181
+        y: 194
+        width: 22
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc99780261bd8ab20800000000000000
+      internalID: 3146005227799812556
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dexPack (1)_72
+      rect:
+        serializedVersion: 2
+        x: 213
+        y: 194
+        width: 22
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ae0516c646a4b900800000000000000
+      internalID: 699366665050459816
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dexPack (1)_73
+      rect:
+        serializedVersion: 2
+        x: 245
+        y: 194
+        width: 22
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10b2452a99c604110800000000000000
+      internalID: 1243112904263478017
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dexPack (1)_74
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 181
+        width: 30
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7616eb39dca7f5b0800000000000000
+      internalID: -5334605184584247682
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dexPack (1)_75
+      rect:
+        serializedVersion: 2
+        x: 49
+        y: 181
+        width: 30
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85dc03b53d4c06c90800000000000000
+      internalID: -7178521393981502120
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dexPack (1)_76
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 181
+        width: 30
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c200c5864aff40680800000000000000
+      internalID: -8789619491129786324
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dexPack (1)_77
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 163
+        width: 30
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 750d782fd673b0350800000000000000
+      internalID: 5983937475251785815
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dexPack (1)_78
+      rect:
+        serializedVersion: 2
+        x: 49
+        y: 163
+        width: 30
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ed5ea203fa2ab090800000000000000
+      internalID: -8018048963369345559
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dexPack (1)_79
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 163
+        width: 30
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8cb5add0815e5ef30800000000000000
+      internalID: 4604338085530590152
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dexPack (1)_80
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 149
+        width: 30
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7bcb166003efb120800000000000000
+      internalID: 2431911914655959933
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dexPack (1)_81
+      rect:
+        serializedVersion: 2
+        x: 49
+        y: 149
+        width: 30
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 685087f8f60b65590800000000000000
+      internalID: -7685761720866306682
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dexPack (1)_82
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 149
+        width: 30
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd7ebb4f25c79e5c0800000000000000
+      internalID: -4185677682929047587
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dexPack (1)_83
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 133
+        width: 30
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 580af14545fd8e110800000000000000
+      internalID: 1290526846523252869
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dexPack (1)_84
+      rect:
+        serializedVersion: 2
+        x: 49
+        y: 133
+        width: 30
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83539efd532fafa50800000000000000
+      internalID: 6555818520794969400
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dexPack (1)_85
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 133
+        width: 30
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9bcd61d834ea8a90800000000000000
+      internalID: -7310780112399643749
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dexPack (1)_86
+      rect:
+        serializedVersion: 2
+        x: 113
+        y: 133
+        width: 30
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c86f38d226fab9d80800000000000000
+      internalID: -8242801856766282100
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dexPack (1)_87
+      rect:
+        serializedVersion: 2
+        x: 145
+        y: 133
+        width: 30
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2dca65f9f00547660800000000000000
+      internalID: 7382613717195074770
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dexPack (1)_88
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 115
+        width: 30
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f66b0628c07eb4c0800000000000000
+      internalID: -4269851391766599945
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dexPack (1)_89
+      rect:
+        serializedVersion: 2
+        x: 49
+        y: 115
+        width: 30
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76dbce232330d8cc0800000000000000
+      internalID: -3707303404118426265
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dexPack (1)_90
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 115
+        width: 30
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f38cb51a0b816540800000000000000
+      internalID: 4999429936788571123
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dexPack (1)_91
+      rect:
+        serializedVersion: 2
+        x: 113
+        y: 115
+        width: 30
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 345a27339dfb164e0800000000000000
+      internalID: -1990098620729088701
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dexPack (1)_92
+      rect:
+        serializedVersion: 2
+        x: 145
+        y: 115
+        width: 30
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7adba42f51e99360800000000000000
+      internalID: 7177015279944981117
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dexPack (1)_93
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 101
+        width: 30
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e2c48de3b2507d90800000000000000
+      internalID: -7102085679625747735
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dexPack (1)_94
+      rect:
+        serializedVersion: 2
+        x: 49
+        y: 101
+        width: 30
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: abcbe22317ecef200800000000000000
+      internalID: 215836817728912570
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dexPack (1)_95
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 101
+        width: 30
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3ef5eacec997b670800000000000000
+      internalID: 8554475130659929662
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dexPack (1)_96
+      rect:
+        serializedVersion: 2
+        x: 113
+        y: 101
+        width: 30
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 286168765b6180290800000000000000
+      internalID: -7924058575976655230
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dexPack (1)_97
+      rect:
+        serializedVersion: 2
+        x: 145
+        y: 101
+        width: 30
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 659f4804f3eb5e4c0800000000000000
+      internalID: -4258788693734262442
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dexPack (1)_98
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 48
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e797ab28937faf5e0800000000000000
+      internalID: -1874914468467934850
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dexPack (1)_99
+      rect:
+        serializedVersion: 2
+        x: 49
+        y: 33
+        width: 31
+        height: 39
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e864fa71293a2f020800000000000000
+      internalID: 2374139801435588238
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dexPack (1)_100
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 37
+        width: 30
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7143b5db81a326a50800000000000000
+      internalID: 6512831889061655575
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dexPack (1)_101
+      rect:
+        serializedVersion: 2
+        x: 63
+        y: 30
+        width: 30
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b64037b3933b2ec0800000000000000
+      internalID: -3590719568371235148
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dexPack (1)_102
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 19
+        width: 30
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a992134736db9e430800000000000000
+      internalID: 3812786794394626458
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dexPack (1)_103
+      rect:
+        serializedVersion: 2
+        x: 58
+        y: 18
+        width: 28
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7df63695c65dbb670800000000000000
+      internalID: 8555666578453262295
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dexPack (1)_104
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 5
+        width: 30
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c46e10ac058af4080800000000000000
+      internalID: -9200950448754661812
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dexPack (1)_105
+      rect:
+        serializedVersion: 2
+        x: 57
+        y: 6
+        width: 30
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5410458eddc704e0800000000000000
+      internalID: -2015415952623004578
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 24eabbabcbac5b94a873134a33a114d8
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":64.0,"y":64.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":0,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      dexPack (1)_0: 7263129433702527264
+      dexPack (1)_1: -7828537476056399753
+      dexPack (1)_10: 3544128142827766072
+      dexPack (1)_100: 6512831889061655575
+      dexPack (1)_101: -3590719568371235148
+      dexPack (1)_102: 3812786794394626458
+      dexPack (1)_103: 8555666578453262295
+      dexPack (1)_104: -9200950448754661812
+      dexPack (1)_105: -2015415952623004578
+      dexPack (1)_11: -4879688037274425190
+      dexPack (1)_12: -8289861095134091121
+      dexPack (1)_13: 3216406907773634197
+      dexPack (1)_14: 1857638283740255438
+      dexPack (1)_15: 1922988452640098691
+      dexPack (1)_16: 6231729158687718654
+      dexPack (1)_17: 684513498366543043
+      dexPack (1)_18: 6321354758685127958
+      dexPack (1)_19: 3918810705547404252
+      dexPack (1)_2: 7765831023526333733
+      dexPack (1)_20: 7849986783550352450
+      dexPack (1)_21: 6799276767308925523
+      dexPack (1)_22: 4227473472728521428
+      dexPack (1)_23: -4076831496285682358
+      dexPack (1)_24: 3439224702126694115
+      dexPack (1)_25: -1468864445630969487
+      dexPack (1)_26: -8626225702992262220
+      dexPack (1)_27: -4260317085275252379
+      dexPack (1)_28: -8278330062050058477
+      dexPack (1)_29: 8880664399557166919
+      dexPack (1)_3: -7129096600960073926
+      dexPack (1)_30: -794334696636265290
+      dexPack (1)_31: -5823445524820984822
+      dexPack (1)_32: -4152644069806365547
+      dexPack (1)_33: 3122372885916263504
+      dexPack (1)_34: 3286460062035753144
+      dexPack (1)_35: 9200680545841234336
+      dexPack (1)_36: 5847522640181543305
+      dexPack (1)_37: -6179517345200623088
+      dexPack (1)_38: -18869317041605057
+      dexPack (1)_39: 8822482618887224104
+      dexPack (1)_4: -573314326002631757
+      dexPack (1)_40: -2001395013117114416
+      dexPack (1)_41: -1362043973251001044
+      dexPack (1)_42: 8318199823138358253
+      dexPack (1)_43: 4533110785278633142
+      dexPack (1)_44: 7177340549005917962
+      dexPack (1)_45: -6478753493924458200
+      dexPack (1)_46: 1329222591666878502
+      dexPack (1)_47: -4941391681037133750
+      dexPack (1)_48: -2285082872024602841
+      dexPack (1)_49: 3604536144159304610
+      dexPack (1)_5: -9118708900086728211
+      dexPack (1)_50: -9136707551217801881
+      dexPack (1)_51: 2318697797027887721
+      dexPack (1)_52: 3656848050158809093
+      dexPack (1)_53: 6049053484687986327
+      dexPack (1)_54: 2833374748635591064
+      dexPack (1)_55: -5749103861596575
+      dexPack (1)_56: 4930835126086032285
+      dexPack (1)_57: 6508946745472289746
+      dexPack (1)_58: 8728893629985815117
+      dexPack (1)_59: -5451306989940219033
+      dexPack (1)_6: 549720278220466801
+      dexPack (1)_60: -2855124866442445642
+      dexPack (1)_61: -5914411715563218004
+      dexPack (1)_62: -5120775508560471927
+      dexPack (1)_63: 52004426268976300
+      dexPack (1)_64: 2605691361361560662
+      dexPack (1)_65: 99144880360695238
+      dexPack (1)_66: -3716156297434626105
+      dexPack (1)_67: 796275095198356151
+      dexPack (1)_68: 3664916129589945106
+      dexPack (1)_69: 3162623377225427347
+      dexPack (1)_7: 4276458214151197455
+      dexPack (1)_70: -3035641877532095243
+      dexPack (1)_71: 3146005227799812556
+      dexPack (1)_72: 699366665050459816
+      dexPack (1)_73: 1243112904263478017
+      dexPack (1)_74: -5334605184584247682
+      dexPack (1)_75: -7178521393981502120
+      dexPack (1)_76: -8789619491129786324
+      dexPack (1)_77: 5983937475251785815
+      dexPack (1)_78: -8018048963369345559
+      dexPack (1)_79: 4604338085530590152
+      dexPack (1)_8: 1065459798223079242
+      dexPack (1)_80: 2431911914655959933
+      dexPack (1)_81: -7685761720866306682
+      dexPack (1)_82: -4185677682929047587
+      dexPack (1)_83: 1290526846523252869
+      dexPack (1)_84: 6555818520794969400
+      dexPack (1)_85: -7310780112399643749
+      dexPack (1)_86: -8242801856766282100
+      dexPack (1)_87: 7382613717195074770
+      dexPack (1)_88: -4269851391766599945
+      dexPack (1)_89: -3707303404118426265
+      dexPack (1)_9: 1112948718244317694
+      dexPack (1)_90: 4999429936788571123
+      dexPack (1)_91: -1990098620729088701
+      dexPack (1)_92: 7177015279944981117
+      dexPack (1)_93: -7102085679625747735
+      dexPack (1)_94: 215836817728912570
+      dexPack (1)_95: 8554475130659929662
+      dexPack (1)_96: -7924058575976655230
+      dexPack (1)_97: -4258788693734262442
+      dexPack (1)_98: -1874914468467934850
+      dexPack (1)_99: 2374139801435588238
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
